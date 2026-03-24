@@ -1,0 +1,12 @@
+import './components/chat-app.js';
+import './components/chat-input.js';
+import './components/chat-message.js';
+import './components/gen/gen-card.js';
+import './components/gen/gen-code.js';
+import './components/gen/gen-table.js';
+import './components/gen/gen-button.js';
+import './components/gen/gen-list.js';
+import './components/gen/gen-todo.js';
+import './components/gen/gen-form.js';
+import './components/gen/gen-select.js';
+import './components/gen/gen-tabs.js';
